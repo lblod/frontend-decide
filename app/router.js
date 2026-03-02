@@ -14,6 +14,7 @@ Router.map(function () {
     this.route('registration');
     this.route('callback');
     this.route('buy-access');
+    this.route('acmidm');
   });
 
   this.route('mock-login');

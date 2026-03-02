@@ -45,13 +45,13 @@
 
             <c.footer class="au-u-margin-top">
               <MockLogin as |login|>
-              <AuButton
-                @width="block"
-                @skin="button"
-                {{on "click" (fn this.buyAccess login.login)}}
-              >
-                Buy access
-              </AuButton>
+                <AuButton
+                  @width="block"
+                  @skin="button"
+                  {{on "click" (fn this.buyAccess login.login)}}
+                >
+                  Buy access
+                </AuButton>
               </MockLogin>
             </c.footer>
           </AuCard>

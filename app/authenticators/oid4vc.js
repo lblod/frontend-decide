@@ -15,13 +15,13 @@ export default class Oid4VcAuthenticator extends BaseAuthenticator {
         'Content-Type': contentType,
       }),
     });
-    if (result.ok) return (await result.json());
+    if (result.ok) return await result.json();
     else throw result;
   }
 
   @waitFor
   async authenticate() {
-    return this.restore()
+    return this.restore();
   }
 
   @waitFor

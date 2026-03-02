@@ -5,6 +5,6 @@ export default class ReceiveCredentialRoute extends Route {
   @service session;
 
   async beforeModel(transition) {
-    this.session.requireAuthentication(transition, 'mock-login');
+    this.session.requireAuthentication(transition, 'auth.acmidm');
   }
 }

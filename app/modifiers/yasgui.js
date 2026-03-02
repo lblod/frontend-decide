@@ -17,8 +17,8 @@ export default modifier(
       requestConfig: { endpoint: '/api/sparql' },
       autofocus: true,
       endpointCatalogueOptions: {
-        renderItem: (() => null)
-      }
+        renderItem: () => null,
+      },
     });
 
     yasgui.config.yasqe.value = defaultQuery;
